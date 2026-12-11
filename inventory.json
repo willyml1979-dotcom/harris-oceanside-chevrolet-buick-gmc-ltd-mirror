@@ -1,6 +1,6 @@
 {
   "dealership": "Harris Oceanside Chevrolet Buick Gmc Ltd",
-  "generated_at": "2026-12-09T22:27:06",
+  "generated_at": "2026-12-10T22:54:15",
   "vehicle_count": 270,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -13,7 +13,7 @@
       "make": "Dodge",
       "model": "Challenger",
       "condition": "used",
-      "price": 38789.0,
+      "price": 37979.0,
       "price_currency": "CAD"
     },
     {
@@ -46,7 +46,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 21449.0,
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -61,13 +61,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Chevrolet Silverado 3500 LT",
+      "name": "2018 Chevrolet Silverado 3500 LT Flat Deck",
       "vin": "1GB3KZCY0JF132241",
       "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/343ee86cd7e6.html",
       "year": 2018,
       "make": "Chevrolet",
       "model": "Silverado 3500",
-      "condition": "used"
+      "condition": "used",
+      "price": 47749.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2018 Honda Odyssey EX-L RES Power Sunroof Navigation",
@@ -103,17 +105,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Ford F-150 XLT No Accidents Panoramic Sunroof",
-      "vin": "1FTEW1E54KFD05340",
-      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/e358f81bd95c.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 43995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Kia Stinger GT-Line No Accidents",
       "vin": "KNAE25LA3K6043522",
       "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/9db8ef6c0a9a.html",
@@ -121,7 +112,7 @@
       "make": "Kia",
       "model": "Stinger",
       "condition": "used",
-      "price": 22790.0,
+      "price": 22590.0,
       "price_currency": "CAD"
     },
     {
@@ -176,7 +167,18 @@
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 69799.0,
+      "price": 69699.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Jeep Wrangler Sahara One Owner Navigation",
+      "vin": "1C4HJXEG0LW208640",
+      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/4b829d8b4fab.html",
+      "year": 2020,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 29990.0,
       "price_currency": "CAD"
     },
     {
@@ -209,7 +211,7 @@
       "make": "Toyota",
       "model": "C-HR",
       "condition": "used",
-      "price": 21998.0,
+      "price": 21999.0,
       "price_currency": "CAD"
     },
     {
@@ -220,7 +222,7 @@
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "used",
-      "price": 33995.0,
+      "price": 33395.0,
       "price_currency": "CAD"
     },
     {
@@ -279,15 +281,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Subaru Crosstrek Sport Power Sunroof Heated Seats",
-      "vin": "JF2GTAGC3M8680612",
-      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/f0f95c9fddf1.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used"
-    },
-    {
       "name": "2021 Tesla Model Y Long Range No Accidents Navigation",
       "vin": "5YJYGDEEXMF264893",
       "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/585bc04aaacb.html",
@@ -315,18 +308,7 @@
       "make": "BMW",
       "model": "X5",
       "condition": "used",
-      "price": 47890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Chevrolet Silverado 1500 LTD Custom No Accidents Remote Start",
-      "vin": "1GCPYBEK1NZ216214",
-      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/a88b2840df29.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 27990.0,
+      "price": 47791.0,
       "price_currency": "CAD"
     },
     {
@@ -338,17 +320,6 @@
       "model": "Silverado 3500",
       "condition": "used",
       "price": 71990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford Escape Plug-in Hybrid SEL Plug-In Hybrid No Accidents Navigation",
-      "vin": "1FMCU0KZXNUB49329",
-      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/1ef3e9568a2f.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Escape Plug-in Hybrid SEL Plug-In Hybrid No Accidents Navigation",
-      "condition": "used",
-      "price": 25959.0,
       "price_currency": "CAD"
     },
     {
@@ -403,7 +374,7 @@
       "make": "RAM",
       "model": "1500 Classic Crew Cab Express No Accidents Heated Seats/Steering Wheel",
       "condition": "used",
-      "price": 35990.0,
+      "price": 33645.0,
       "price_currency": "CAD"
     },
     {
@@ -414,7 +385,7 @@
       "make": "Tesla",
       "model": "Model Y",
       "condition": "used",
-      "price": 47799.0,
+      "price": 46994.0,
       "price_currency": "CAD"
     },
     {
@@ -458,7 +429,7 @@
       "make": "Chevrolet",
       "model": "Corvette 2LT Z51 Performance No Accidents Low Kilometers",
       "condition": "used",
-      "price": 85271.0,
+      "price": 85978.0,
       "price_currency": "CAD"
     },
     {
@@ -588,7 +559,7 @@
       "make": "Nissan",
       "model": "Leaf Hatchback SV PLUS Navigation Heated Seats/Steering Wheel",
       "condition": "used",
-      "price": 26900.0,
+      "price": 23997.0,
       "price_currency": "CAD"
     },
     {
@@ -599,7 +570,7 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "used",
-      "price": 41890.0,
+      "price": 41497.0,
       "price_currency": "CAD"
     },
     {
@@ -665,8 +636,17 @@
       "make": "Toyota",
       "model": "Corolla Cross",
       "condition": "used",
-      "price": 32490.0,
+      "price": 31994.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Tundra SR",
+      "vin": "5TFLA5DB1PX127988",
+      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/5a0b403f87f9.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "used"
     },
     {
       "name": "2024 Chevrolet Blazer EV eAWD LT",
@@ -821,17 +801,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Tesla Model 3 One Owner No Accidents",
-      "vin": "5YJ3E1EA2RF893034",
-      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/7fb5e7c2bd34.html",
-      "year": 2024,
-      "make": "Tesla",
-      "model": "Model 3",
-      "condition": "used",
-      "price": 42209.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Audi Q8 Progressiv No Accidents Panoramic Sunroof",
       "vin": "WA1DVBF18SD036040",
       "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/01ac698ed755.html",
@@ -940,6 +909,15 @@
       "condition": "used",
       "price": 47790.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Ford Ranger XLT",
+      "vin": "1FTER4HH3SLE08152",
+      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/used/57dbfdc4ba48.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "used"
     },
     {
       "name": "2025 GMC Sierra 1500 SLT No Accidents Power Sunroof",
@@ -1598,7 +1576,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 63354.0,
+      "price": 57354.0,
       "price_currency": "CAD"
     },
     {
@@ -1609,7 +1587,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 75324.0,
+      "price": 73324.0,
       "price_currency": "CAD"
     },
     {
@@ -1620,7 +1598,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 59959.0,
+      "price": 54959.0,
       "price_currency": "CAD"
     },
     {
@@ -1796,7 +1774,7 @@
       "make": "Chevrolet",
       "model": "Silverado 2500",
       "condition": "new",
-      "price": 87723.0,
+      "price": 83728.0,
       "price_currency": "CAD"
     },
     {
@@ -1818,7 +1796,7 @@
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "new",
-      "price": 81314.0,
+      "price": 80319.0,
       "price_currency": "CAD"
     },
     {
@@ -1829,7 +1807,7 @@
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "new",
-      "price": 106764.0,
+      "price": 105769.0,
       "price_currency": "CAD"
     },
     {
@@ -1840,7 +1818,7 @@
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "new",
-      "price": 107148.0,
+      "price": 111189.0,
       "price_currency": "CAD"
     },
     {
@@ -1852,17 +1830,6 @@
       "model": "Silverado 3500",
       "condition": "new",
       "price": 121309.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 LT",
-      "vin": "2GC4KTEY6T1253523",
-      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/new/f8bf1bf81cd5.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 94509.0,
       "price_currency": "CAD"
     },
     {
@@ -1907,17 +1874,6 @@
       "model": "Silverado 3500",
       "condition": "new",
       "price": 94214.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado EV Max Range LT Fixed Glass Sunroof Super Cruise",
-      "vin": "1GC400EL1TU419556",
-      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/new/4bb666cfed04.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado EV Max Range LT Fixed Glass Sunroof Super Cruise",
-      "condition": "new",
-      "price": 113484.0,
       "price_currency": "CAD"
     },
     {
@@ -2060,7 +2016,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 30939.0,
+      "price": 31939.0,
       "price_currency": "CAD"
     },
     {
@@ -2223,7 +2179,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 92912.0,
+      "price": 90912.0,
       "price_currency": "CAD"
     },
     {
@@ -2234,7 +2190,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 92449.0,
+      "price": 90449.0,
       "price_currency": "CAD"
     },
     {
@@ -2245,7 +2201,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 89543.0,
+      "price": 90543.0,
       "price_currency": "CAD"
     },
     {
@@ -2368,6 +2324,24 @@
       "condition": "new",
       "price": 84984.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 Pro",
+      "vin": "1GTPUAEK6TZ593382",
+      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/new/9aeb41ebf5ec.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 Pro",
+      "vin": "1GTPUAEKXTZ593692",
+      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/new/8666ce7d7850.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new"
     },
     {
       "name": "2026 GMC Sierra 2500HD Crew Cab Pro",
@@ -2796,6 +2770,26 @@
       "model": "Acadia",
       "condition": "new",
       "price": 76439.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Canyon Elevation",
+      "vin": "1GTP2BEE0V1139183",
+      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/new/cf6042962f84.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Canyon",
+      "condition": "new"
+    },
+    {
+      "name": "2027 GMC Canyon AT4",
+      "vin": "1GTP2DEE7V1139242",
+      "url": "https://willyml1979-dotcom.github.io/harris-oceanside-chevrolet-buick-gmc-ltd-mirror/new/08f320bb6433.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Canyon",
+      "condition": "new",
+      "price": 66104.0,
       "price_currency": "CAD"
     },
     {
